@@ -1,0 +1,10 @@
+{
+  "id": "runescribe",
+  "name": "Rune Scribe",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "A writing-statistics grimoire for English and CJK word counts, folders, and frequency analysis.",
+  "author": "xHou",
+  "authorUrl": "https://xhou.me",
+  "isDesktopOnly": false
+}

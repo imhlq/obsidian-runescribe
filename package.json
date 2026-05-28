@@ -1,0 +1,28 @@
+{
+  "name": "obsidian-runescribe",
+  "version": "0.1.0",
+  "description": "Rune Scribe is an Obsidian plugin for English and CJK word statistics and frequency analysis.",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production",
+    "test": "tsc -p tsconfig.test.json && node --test dist-tests/**/*.test.js"
+  },
+  "keywords": [
+    "obsidian",
+    "word-count",
+    "cjk",
+    "writing",
+    "frequency-analysis"
+  ],
+  "author": "xHou",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.11.30",
+    "builtin-modules": "^3.3.0",
+    "esbuild": "^0.20.2",
+    "obsidian": "^1.5.12",
+    "tslib": "^2.6.2",
+    "typescript": "^5.4.3"
+  }
+}

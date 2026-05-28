@@ -1,0 +1,3 @@
+node_modules/
+dist-tests/
+.DS_Store
